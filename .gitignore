@@ -1,2 +1,6 @@
 .auth_secret
 imagenes/
+.env
+*.db
+__pycache__/
+.venv/

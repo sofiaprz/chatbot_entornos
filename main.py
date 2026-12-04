@@ -350,5 +350,7 @@ def eliminar_conversacion(conversacion_id: int, session: SessionDep, usuario: Us
     session.commit()
     return {"ok": True, "mensajes_eliminados": len(mensajes)}
 
+from fastapi.staticfiles import StaticFiles
+app.mount("/", StaticFiles(directory="static", html=True), name="static")
 # SELECT * Mensaje
 # WHERE conversacion_id = X
